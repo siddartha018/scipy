@@ -150,6 +150,8 @@ import json
 import pytest
 import scipy
 
+import utils.transport
+import utils.session
 CYTHON_BLAS_ILP64 = (
     scipy.show_config(mode='dicts')['Build Dependencies']['blas']['cython blas ilp64']
 )
